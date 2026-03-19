@@ -1,0 +1,68 @@
+# ── CREDENTIALS — NEVER COMMIT ───────────────────────────
+.env
+
+# ── PYTHON ───────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── AI MODEL ─────────────────────────────────────────────
+# Large model file — download separately via ultralytics
+yolov8n.pt
+yolov8n.engine
+*.pt
+*.engine
+
+# ── RECORDINGS & SNAPSHOTS ───────────────────────────────
+# These are runtime outputs — not source code
+recordings/
+snapshots/
+
+# ── VIRTUAL ENV ──────────────────────────────────────────
+venv/
+.venv/
+env/
+
+# ── OS FILES ─────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── EDITOR ───────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── PHASE 2 ──────────────────────────────────────────────
+zones.json
+alert_history.db
+
+
+# CUSTOS — .gitignore
+
+# Credentials — NEVER commit these
+.env
+
+# AI model weights — large binary, distribute separately
+*.pt
+*.onnx
+
+# Runtime output directories
+snapshots/
+recordings/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
